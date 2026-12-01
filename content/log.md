@@ -1118,3 +1118,91 @@ Integrazione del paper sull'uso degli LLMs per la sintesi dei dialoghi nel collo
 - `sintesi/ai-generativa-in-psicoterapia` (in `wiki/` e in `quartz/content/`): tolto un `end` in più nel secondo grafico, che chiudeva un `subgraph` inesistente e causava un errore di sintassi.
 - Controllati gli altri blocchi Mermaid della wiki: nessun altro `end` in eccesso (quelli in `jml-1001` e `sociotechnical-safety-in-clinical-ai` chiudono correttamente blocchi `loop`/`alt`).
 - Build locale riuscita. Le modifiche vanno ancora pubblicate.
+
+## [2026-10-29] ingest | psychology-matters-ai-age
+- Fonte `psychology-matters-ai-age.pdf`, classe `scientifica` (compendio istituzionale APA di articoli del *Monitor on Psychology*, gennaio–agosto 2026, chiuso nel settembre 2026), letta per intero (32 pagine; 3 pagine solo immagini, 2 pagine pubblicitarie escluse dal riassunto). Rendering PDF non disponibile (manca `pdftoppm`): testo estratto con `pypdf` per intervalli di pagine; gli abbinamenti numero-etichetta dei due riquadri di sondaggio (pp. 16 e 23) sono stati verificati sulle coordinate del testo, perché l'ordine di estrazione era fuorviante.
+- Citazione: articoli firmati citati per autore (Evans, 2026; Palmer, 2026; Stringer, 2026; Abrams, 2026a, 2026b); schede non firmate citate come APA (2026). Volume e URL non riportati nel compendio [da verificare]. Gli studi citati dagli articoli sono riportati come fonti secondarie («citati in»).
+- Creata:
+  - `apa-2026-why-psychology-matters-ai-age`: scheda della fonte (sviluppo dell'IA e ruoli degli psicologi, sensing e Therabot, Practitioner Pulse 2025, Chatbots and Mental Health Survey 2026, sei temi da affrontare con i pazienti, guida «gli output dell'IA sono input, non conclusioni», Work in America 2026, offloading e deskilling).
+- Aggiornate:
+  - `concetti/cognitive-offloading-e-diagnostic-deskilling`: sezione sulle evidenze empiriche (Lee et al., Melumad et al., Gerlich, Lu et al., Budzyń et al., esperti e novizi, analisi dei compiti);
+  - `concetti/automation-bias-clinical-reasoning`: lo studio sui gastroenterologi citato alla Giornata Nazionale della Psicologia, prima `[da verificare]`, è ricondotto a Budzyń et al. (2025) come fonte secondaria; nuova sezione sulla sequenza del ragionamento con note e sintesi dell'IA;
+  - `concetti/gestione-clinica-paziente-ia`: dati del sondaggio APA, sei temi APA, domanda di intake; `tipo_fonte` portato a `[interna, scientifica]`, aggiunta la sezione `## Riferimenti Bibliografici`; la lacuna di linee guida segnalata in riunione è ora riletta alla luce dei materiali APA;
+  - `concetti/digital-therapeutics-ai`: engagement delle DTx, risultati di Therabot, regolazione FDA;
+  - `concetti/fenotipizzazione-computazionale`: LLM come sintesi dei dati passivi e uso condiviso con il paziente, discriminazione, progettazione, biotipi;
+  - `cognitive-debt-in-generative-ai`: stato di preprint di Kosmyna et al. e contrappeso dell'uso strutturato;
+  - `concetti/artificial-intelligence-replacement-dysfunction`: correzione del dato del 77% e sezione sui sondaggi sul timore di obsolescenza;
+  - `sintesi/ai-in-psicoterapia-2023-2026`: nota di confronto con i dati del compendio;
+  - `apa-artificial-intelligence-ebooklet`, `apa-2026-guida-consigli-ia`: link alla nuova scheda.
+- Contraddizioni e divergenze segnalate:
+  - il 77% del Chatbots and Mental Health Survey 2026 riguarda gli psicologi i cui pazienti hanno parlato dell'uso dell'IA, non i pazienti che la usano: corretto in `artificial-intelligence-replacement-dysfunction`; in `sintesi/ai-in-psicoterapia-2023-2026` la formulazione «uso regolare per supporto emotivo» è più forte della fonte;
+  - il 35% di «terapeuta supplementare» e il 13% di relazioni parasociali di `sintesi/ai-in-psicoterapia-2023-2026` non compaiono nel compendio, che riporta invece un 33% di uso come supporto alla terapia [da verificare];
+  - Therabot: il compendio parla di 8 settimane d'uso, `relational-engagement-paradox-genai` di un intervento di 4 settimane [da verificare sull'originale].
+- Non risolto: `concetti/fenotipizzazione-computazionale` non ha il campo `source_papers`; non è stato aggiunto per non registrarvi una sola delle fonti della pagina.
+- `index.md`: riga nel dominio 5, sottotema «Processi terapeutici, CBT e pratica clinica aumentata», scelto perché la maggior parte del compendio riguarda la pratica clinica; totale del dominio da 177 a 178. Il conteggio del sottotema era errato già prima (68, contro 78 voci effettive): portato a 79, ora coerente con il totale del dominio.
+- Verifica con script: 0 wikilink rotti nelle pagine create o toccate, 0 link dell'indice verso file inesistenti, nessun wikilink a verbali interni nella nuova pagina, fine riga coerenti in tutti i file modificati.
+
+## [2026-11-06] ingest | 10-23-riunione-onboarding-piattaforma-clinica
+- Fonte `10-23 Demo commerciale_ software gestionale _Eva_ per terapeuti-transcript.txt`, classe `interna`, come il verbale del 16 ottobre. Letta per intero. Omessi il numero di telefono e l'indirizzo email dettati durante l'incontro.
+- Creata: `10-23-riunione-onboarding-piattaforma-clinica`, con «riunione» nel nome perché `/publish` escluda il file. `tipo_fonte: [interna, scientifica]` per il confronto con la guida OPPV, l'unica fonte citata in APA.
+- Aggiornata: `10-16-riunione-demo-piattaforma-pilota` (onboarding segnato come svolto, link).
+- Punti segnalati: «Eva» nel titolo del file è verosimilmente un errore, perché Eva è una rappresentante del fornitore e «inside of Eva» sembra «instead of Eva»; il nome del prodotto resta da verificare. Il comportamento dell'assistente in assenza di informazioni diverge tra dimostrazione e prova di Matilde.
+- Controllo sul PDF della guida OPPV: il modello di consenso ammette registrazione e trascrizione con consenso specifico e prevede una trascrizione anonimizzata, mentre il vademecum vieta registrazione e bot nelle sedute su Zoom e Teams. Lo schema di `configurazione-sicurezza-piattaforme-ia-clinica` è più assoluto della guida: non modificato, da rivedere.
+
+## [2026-11-06] ingest | 10-23-riunione-progettazione-corso-ia-clinici
+- Fonte `10-23 Riunione_ Progettazione corso AI per clinici, struttura moduli, target, etica e accreditamento-transcript.txt`, classe `interna`. Letta per intero. Parlanti non indicati nel transcript.
+- Creata: `10-23-riunione-progettazione-corso-ia-clinici`.
+- Aggiornate:
+  - `progetto-corso-ia-clinici`: sezione «Aggiornamenti dopo la bozza v0.1» e riga sul monte ore. Le sequenze da 180 minuti non sono state ricalibrate;
+  - `concetti/microprogettazione-formativa-ia`: scelte successive del gruppo su validazione, debriefing e on demand;
+  - `supervisione-clinica-ai`: impressione non empirica sull'uso dell'IA come supervisione informale, citata in testo semplice; aggiunta la classe `interna`;
+  - `10-02-riunione-corso-ai-terapeuti-software`: monte ore superato e link.
+- Divergenze segnalate: «15 marzo» indicato come venerdì, ma nel 2027 è un lunedì; monte ore passato da circa 15 a 24 ore; focus group abbandonato; formato passato a online settimanale. I compensi sono riportati solo nel verbale, che non è pubblicato, e senza cifre perché il transcript non ne contiene.
+
+## [2026-11-06] ingest | 10-28-riunione-riparto-moduli-corso-ia
+- Fonte `10-28 Riunione di lavoro_ Progettazione corso di formazione sull'IA nella pratica clinica CBT-transcript.txt`, classe `interna`. Letta per intero. Omesse le conversazioni personali non pertinenti.
+- Creata: `10-28-riunione-riparto-moduli-corso-ia`.
+- Aggiornate: `progetto-corso-ia-clinici` (riparto, messaggio, prova dei Moduli 1 e 2), `10-02-riunione-corso-ai-terapeuti-software` e `10-16-riunione-demo-piattaforma-pilota` (link).
+- Non risolto: il riparto dei moduli è 2, 5, 6 e 1, 3, 4, ma il transcript non permette di attribuire con certezza i gruppi ad Andrea e Matilde.
+- `index.md`: tre righe nella Sezione 7, sottosezione «Riunioni del gruppo»; conteggio da 17 a 20. `quartz/content/` non è stata toccata: le modifiche a `concetti/microprogettazione-formativa-ia` e `supervisione-clinica-ai` richiedono `/publish`.
+- Problemi rilevati e non corretti: `progetto-corso-ia-clinici` non è in `index.md` né era nel registro, ha wikilink ai verbali in `## Relazioni` e il suo nome non è escluso da `/publish`; l'indice di `wiki-search` restituisce nomi di file superati; `./wiki-search.cmd` lanciato dalla shell Bash fallisce per lo spazio nel percorso del vault, quindi la ricerca è stata eseguita chiamando direttamente `.qmd/scripts/wiki-search.ps1`.
+
+## [2026-11-10] ingest | 11-06-riunione-therapy-support-roadmap-greta
+- Fonte `11-06 Discussione di gruppo_ Therapy Support e roadmap di Greta 2027-transcript.txt`, classe `interna`. Letta per intero (1.030 righe). Parlanti non indicati nel transcript, attribuiti dal contesto (Andrea, Matilde, Erica, Gabriele). Omesse le conversazioni personali finali.
+- Creata: `11-06-riunione-therapy-support-roadmap-greta` (con «riunione» nel nome per l'esclusione da `/publish`):
+  - conferma del nome del prodotto **Therapy Support** e del ruolo di Eva come promoter commerciale;
+  - esito delle prove pratiche: analisi di seduta singola (separazione automatica dei parlanti sull'audio, ABC con segnalazione delle ipotesi quando un punto non è esplorato, etichettatura colorata sul transcript, scheda ACCS e mappa dei modi Schema Therapy), scheda aggregata «informazioni sulla terapia» con concettualizzazione stile Beck e assistente conversazionale contestualizzato sul paziente (giudicato la funzione più utile);
+  - valutazione del gruppo: interfaccia dispersiva, etichettatura granulare utile per la ricerca ma sovradimensionata per il clinico, personalizzazione dipendente dal fornitore, costi (circa 99 €/mese fino a 80 sedute, 140 €/mese senza limiti) non giustificati per il singolo professionista; decisione di non adottare la piattaforma;
+  - privacy e infrastruttura: distinzione tra disattivazione del training nei piani Pro individuali e *zero data retention* nei contratti Business/Enterprise (attivato da Studi Cognitivi), prospettiva di modelli open-weight in locale e architettura agnostica rispetto al singolo LLM;
+  - roadmap di Greta per il 2027: completamento del multi-tenant (inTherapy, privati, scuola) e dell'help desk automatizzato con IA; obiettivo 2027 di integrare registrazioni e transcript con codifica strutturata per ridurre il rumore di fondo, doppio flusso di estrazione (clinica vs. ricerca) e ipotesi di orchestratore multi-agente; esercizio di progettazione del «cruscotto ideale» per la riunione del 4 dicembre 2026.
+- Aggiornate: `10-02-riunione-corso-ai-terapeuti-software`, `10-16-riunione-demo-piattaforma-pilota`, `10-23-riunione-onboarding-piattaforma-clinica`, `10-28-riunione-riparto-moduli-corso-ia` (azioni segnate come svolte, conferma del nome Therapy Support, nota sulla conservazione 24/48 ore, link).
+
+## [2026-11-10] ingest | 11-10-riunione-progettazione-corso-modulo-1
+- Fonte `11-10 Riunione_ Progettazione corso sull'uso dell'IA in ambito clinico-transcript.txt`, classe `interna`. Letta per intero (772 righe). Omesse le conversazioni iniziali e l'indirizzo email dettato durante l'incontro.
+- Creata: `11-10-riunione-progettazione-corso-modulo-1`:
+  - definizione dello standard in 4 parti per ciascun modulo (organizzazione dei contenuti/guida docente, scaletta, slide con lo stile visivo di Matilde, schede esercitazioni e capitolo del manuale riscritto per singolo modulo) e condivisione nella cartella Google Drive «master»;
+  - revisione della sequenza da 4 ore del Modulo 1: patto d'aula con spiegazione di anonimizzazione e addestramento sui piani gratuiti, prova a freddo, teoria con dimostrazione dal vivo («interrogami» ed evitare prompt lunghi e rumorosi) e 5 minuti sulla scelta tra piani gratuiti e Pro (ChatGPT, Claude, Gemini) e Chatbot Arena, Esercitazione 1A con R.O.C.C.O., 3 iterazioni e 2 destinatari più debriefing esteso, slide visiva a colori sui 5 tipi di problema dell'output, Esercitazione 1B in due parti (caccia agli errori su risposta compiacente ed errata sull'insonnia + verifica dal vivo di 3 DOI), chiusura su costi/benefici della verifica e impatto ambientale dell'IA;
+  - accordo per unificare alle 12:00 di venerdì 13 novembre il colloquio di verifica con Nicola Sporek (Therapy Support) e fissazione della prossima revisione dei materiali per venerdì 27 novembre 2026 alle 10:00.
+- Aggiornate:
+  - `progetto-corso-ia-clinici`: aggiornata la tabella post-bozza v0.1 e la sezione sul Modulo 1 con il pacchetto standard e le scelte del 10 novembre;
+  - `modello-rocco`: i cinque campi dell'acronimo (Ruolo, Obiettivo, Contesto, Criteri, Formato/Output) sono ora attestati direttamente nelle slide e nelle schede del Modulo 1 discusse dal gruppo, superando la dipendenza circolare dal solo manuale; resta `[da verificare]` l'efficacia empirica della griglia;
+  - `concetti/microprogettazione-formativa-ia`: aggiunta la standardizzazione del pacchetto modulo in quattro materiali;
+  - `10-23-riunione-onboarding-piattaforma-clinica`, `10-28-riunione-riparto-moduli-corso-ia`: azioni e link aggiornati.
+- `index.md`: aggiunte le due riunioni nella Sezione 7, sottosezione «Riunioni del gruppo» (conteggio della Sezione 7 da 21 a 23); completate le descrizioni di `modello-rocco` (prima troncata) e `concetti/microprogettazione-formativa-ia` (prima generica). `quartz/content/` non è stata modificata: gli aggiornamenti a `modello-rocco` e `concetti/microprogettazione-formativa-ia` richiedono `/publish`.
+
+## [2026-12-01] ingest | 12-01-riunione-revisione-materiali-moduli-2-4-5
+- Fonte `12-01 Riunione di lavoro_ Materiali didattici, esercitazioni e scadenze-transcript.txt`, classe `interna`. Letta per intero (642 righe). Parlanti attribuiti dal contesto (Andrea e Matilde; gli interventi di Matilde compaiono sotto più etichette). Omesse le conversazioni personali e sanitarie iniziali e finali.
+- Creata: `12-01-riunione-revisione-materiali-moduli-2-4-5`:
+  - Modulo 2: sei criteri di delegabilità (inferenza, rischio, reversibilità, destinatario, dati, verificabilità), esito a semaforo dell'Es. 2A con varianti che cambiano una condizione; da chiarire la colonna «operazione» (2A), la «previsione» (2B) e il punto 2 dell'albero decisionale;
+  - Modulo 4: Es. 6 senza simulazione; Es. 7 con demo dei docenti in plenaria e triadi terapeuta/paziente/osservatore, griglia di autovalutazione del terapeuta, chiarimento che il rifiuto del paziente non va negoziato;
+  - Modulo 5: simulate dal vivo dei docenti al posto dei casi scritti;
+  - consegne tra moduli; controllo incrociato dei materiali entro il 9 dicembre 2026, poi via libera a Roberta per pubblicizzare il corso da gennaio.
+- Aggiornate: `progetto-corso-ia-clinici` (righe «Lancio» e «Materiali», nuova riga «Consegne tra moduli», lacune dei Moduli 2, 4 e 5, `source_papers`); `11-10-riunione-progettazione-corso-modulo-1` (azioni e link); `11-06-riunione-therapy-support-roadmap-greta` (link).
+- Divergenze segnalate: l'Es. 7 passa da video simulato a demo recitata e triadi; i criteri di delegabilità salgono da quattro (RAA 3 del Modulo 2) a sei. Il transcript accenna a una revisione già svolta del Modulo 1, verosimilmente il 27 novembre, senza fonte in `raw/` [da verificare].
+
+## [2026-12-01] ingest | 12-01-riunione-coprogettazione-ia-didattica-cooperativa
+- Fonte `12-01 Riunione di lavoro_ collaborazione sull’IA nella formazione psicoterapeutica-transcript.txt`, classe `interna`. Letta per intero (374 righe). Etichette dei parlanti in parte invertite nel transcript, attribuzione dal contesto. Omessi i datori di lavoro precedenti del referente tecnico della cooperativa.
+- Creata: `12-01-riunione-coprogettazione-ia-didattica-cooperativa`: proposta della cooperativa in due filoni (alfabetizzazione di base sull'IA per i docenti; co-progettazione per ingegnerizzare gli esperimenti didattici), modello formativo della scuola (tre figure didattiche, syllabus standardizzato tra sedi, giornate di 8 ore metà frontali e metà esercitazione), sperimentazioni di Andrea (simulatore di pazienti su Google AI Studio giudicato caricaturale, idea di tutor RAG proattivo distinto da NotebookLM), stack tecnologico della cooperativa e strumenti della scuola.
+- Aggiornata: `clinical-ai-simulation` (limite osservato dal gruppo sui pazienti simulati, citato in testo semplice come esperienza e non come dato; `source_papers`).
+- Punti da verificare: nome della cooperativa («Refresh Academy» nel transcript); «ecodidatta», verosimilmente co-didatta; se il bot su Google AI Studio coincida con il Trainer Simulator.
+- `index.md`: due righe nella Sezione 7, sottosezione «Riunioni del gruppo»; conteggio da 23 a 25. `quartz/content/` non è stata toccata: la modifica a `clinical-ai-simulation` richiede `/publish`. L'indice di ricerca QMD risulta aggiornato a 95 giorni fa.

@@ -1,7 +1,7 @@
 ---
 tags: [automation-bias, clinical-reasoning, cognitive-offloading, dual-process-theory, deskilling, trial-rct, medical-ai]
 tipo_fonte: [scientifica, interna, evento]
-source_papers: ["AI Generativa in Psicoterapia.docx", "[Italian (auto-generated)] Giornata Nazionale della Psicologia 2026 - IA – Intelligenza Artificiale Quo Vadis [DownSub.com].txt"]
+source_papers: ["AI Generativa in Psicoterapia.docx", "[Italian (auto-generated)] Giornata Nazionale della Psicologia 2026 - IA – Intelligenza Artificiale Quo Vadis [DownSub.com].txt", "psychology-matters-ai-age.pdf"]
 ---
 
 # Automation Bias nel Ragionamento Clinico e Paradosso dell'Esperienza
@@ -81,9 +81,18 @@ graph LR
 
 ### La prospettiva della pratica medica
 Alla Giornata Nazionale della Psicologia 2026 un neurologo ha descritto tre meccanismi osservati nella pratica (cfr. [[10-10-giornata-nazionale-psicologia-ia-quo-vadis]]). Sono osservazioni di un relatore; gli studi citati non sono stati verificati.
-- **Deskilling:** in uno studio sui gastroenterologi, i medici che lavoravano con il supporto dell'IA, una volta rimosso il supporto, tornavano a un livello inferiore a quello di partenza [da verificare].
+- **Deskilling:** in uno studio sui gastroenterologi, i medici che lavoravano con il supporto dell'IA, una volta rimosso il supporto, tornavano a un livello inferiore a quello di partenza. Lo studio corrisponde probabilmente a quello di Budzyń et al. (2025), riportato dal *Monitor on Psychology*: in Polonia il tasso di rilevazione dei polipi nelle colonscopie senza IA è sceso dal 28,4% al 22,4% nei 3 mesi successivi all'introduzione dell'IA (Budzyń et al., 2025, citati in Abrams, 2026b). Il dato non è stato verificato sull'articolo originale; vedi [[cognitive-offloading-e-diagnostic-deskilling]].
 - **Paradosso dell'accuratezza:** l'automation bias cresce con l'accuratezza del sistema. Se l'IA sbaglia due volte su dieci si controlla sempre; se sbaglia una volta su centomila, quando si è in disaccordo si dubita di sé.
 - **Asimmetria medico-legale:** poiché la responsabilità resta in capo al professionista (legge 132/2025), l'accordo con l'IA offre una copertura, mentre il disaccordo espone il medico: se va contro l'output e sbaglia, l'output può essere usato contro di lui. Questo spinge ulteriormente verso l'accordo.
+
+### Note e sintesi di seduta: proteggere la sequenza del ragionamento
+Una scheda del compendio APA del 2026, adattata da un webinar di Upheal (azienda che vende note cliniche generate dall'IA), applica lo stesso problema alla documentazione psicoterapeutica (American Psychological Association [APA], 2026):
+- una sintesi automatica non è una trascrizione ma un'interpretazione strutturata; se arriva per prima, fornisce la cornice e può creare una chiusura prematura sulla formulazione, rendendo l'esplorazione più confermativa che generativa;
+- il rischio principale non è l'errore evidente ma lo spostamento silenzioso di ciò che si ricorda della seduta, di quanto in fretta si chiude la formulazione e di quanto a lungo si tollera l'incertezza;
+- sequenza proposta: (1) fare prima il proprio passaggio clinico (che cosa è stato significativo, che cosa resta aperto, quale ipotesi, quali alternative); (2) consultare l'IA come seconda voce, non come cornice da rifinire; (3) confrontare, interrogare e rivedere l'ipotesi dove la cornice dell'IA diverge; (4) usare il tempo risparmiato per stare con l'incertezza e considerare spiegazioni concorrenti;
+- formula di sintesi: «gli output dell'IA sono input, non conclusioni».
+
+L'indicazione è coerente con [[human-in-the-reasoning]]: il clinico genera e verifica le proprie ipotesi prima di confrontarle con l'output. Le opinioni espresse nel webinar non rappresentano necessariamente quelle dell'APA (APA, 2026). Vedi [[apa-2026-why-psychology-matters-ai-age]].
 
 ---
 
@@ -97,7 +106,11 @@ Alla Giornata Nazionale della Psicologia 2026 un neurologo ha descritto tre mecc
 - [[sycophantic-mirroring]]
 - [[etica-privacy-bias-ia-clinica]]
 - [[10-10-giornata-nazionale-psicologia-ia-quo-vadis]]
+- [[cognitive-offloading-e-diagnostic-deskilling]]
+- [[apa-2026-why-psychology-matters-ai-age]]
 
 ## Riferimenti Bibliografici
+- Abrams, Z. (2026b, luglio/agosto). How AI is reshaping human skills and thinking. *Monitor on Psychology*. Raccolto in American Psychological Association (2026), *Why psychology matters in the AI age*. Volume e URL non riportati [da verificare].
+- American Psychological Association. (2026). *Why psychology matters in the AI age* [Raccolta di articoli del *Monitor on Psychology*]. L'URL non è riportato nel PDF [da verificare].
 - Kim, B. H., & Wang, C. (2025). Large language models for interpretable mental health diagnosis [Preprint]. AAAI 2025 Workshop on Large Language Models and Generative AI for Health (GenAI4Health). *arXiv*. https://doi.org/10.48550/arXiv.2501.07653
 - Qazi, I. A., Ali, A., Khawaja, A. U., Akhtar, M. J., Sheikh, A. Z., & Alizai, M. H. (2025). Automation bias in large language model assisted diagnostic reasoning among AI-trained physicians [Preprint]. *medRxiv*. https://doi.org/10.1101/2025.08.23.25334280

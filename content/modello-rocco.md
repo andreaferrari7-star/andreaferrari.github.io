@@ -1,15 +1,15 @@
 ---
 tags: [prompt-engineering, cbt, clinical-reasoning, coast-framework, llm4cbt]
 tipo_fonte: [scientifica, interna]
-source_papers: ["10-02 Riunione_ Corso AI per terapeuti e valutazione software-Summary.md", "Ricerca Prompting LLM Clinico Sanitario.pdf", "Ricerca AI In Psicoterapia.docx"]
+source_papers: ["10-02 Riunione_ Corso AI per terapeuti e valutazione software-Summary.md", "11-10 Riunione_ Progettazione corso sull'uso dell'IA in ambito clinico-transcript.txt", "Ricerca Prompting LLM Clinico Sanitario.pdf", "Ricerca AI In Psicoterapia.docx"]
 ---
 
 # Modello R.O.C.C.O.
 
 ## Definizione Operativa
-- Griglia per la stesura di prompt clinici usata nel corso del gruppo: nel Modulo 1 i partecipanti riscrivono un prompt spontaneo con l'acronimo ROCCO, iterano e confrontano gli output (cfr. riunione del gruppo del 2 ottobre 2026).
-- I cinque campi dell'acronimo (Ruolo, Obiettivo, Contesto, Criteri, Output) e lo scopo di ridurre l'ambiguità pragmatica degli LLM provengono dal manuale tecnico del corso, generato a partire da questa wiki e quindi non utilizzabile come fonte indipendente [da verificare].
-- **Utilità CBT:** Lo scopo dichiarato è ottenere output strutturati, prodotti su dati de-identificati e utilizzabili in seduta, limitando allucinazioni e violazioni deontologiche; l'efficacia della griglia non è stata verificata [da verificare].
+- Griglia didattica per la stesura di prompt usata nel corso del gruppo: nel Modulo 1 i partecipanti partono da un prompt spontaneo, lo riscrivono esplicitando i cinque elementi dell'acronimo **R.O.C.C.O.** (**Ruolo, Obiettivo, Contesto, Criteri, Formato/Output**), iterano con almeno tre richieste successive e confrontano gli output adattandoli a due destinatari diversi (cfr. riunioni del gruppo del 2 ottobre e del 10 novembre 2026).
+- Nella progettazione del Modulo 1 la griglia è presentata non come formula rigida o invito a scrivere prompt lunghissimi, ma come guida al ragionamento per osservare come cambia l'output aggiungendo ciascun elemento e selezionando solo il contesto rilevante senza introdurre «rumore» (cfr. riunione del gruppo del 10 novembre 2026).
+- **Utilità CBT / Applicativa:** Euristica didattica pensata per aiutare il clinico a esplicitare le variabili contestuali e i criteri che altrimenti il modello decide da sé; l'efficacia empirica della griglia nel ridurre allucinazioni o errori clinici non è stata verificata [da verificare].
 
 ## Evidenze dalla Letteratura
 - Il *Chain-of-Thought* non vincolato peggiora le prestazioni nell'86,3% dei 95 LLM valutati su 87 compiti con testi clinici reali (Wu et al., 2025). L'ipotesi che una griglia prescrittiva come R.O.C.C.O. contenga questo effetto non è stata verificata empiricamente [da verificare].

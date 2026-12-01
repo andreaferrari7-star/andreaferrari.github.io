@@ -23,3 +23,4 @@ source_papers: ["artificial-ebooklet.pdf"]
 
 ## Relazioni
 - Vedi anche: [[etica-privacy-bias-ia-clinica]], [[linee-guida-reporting-ai-generativa-chart-elevate]], [[supervisione-clinica-ai]]
+- Raccolta successiva dello stesso tipo, con articoli del 2026: [[apa-2026-why-psychology-matters-ai-age]]

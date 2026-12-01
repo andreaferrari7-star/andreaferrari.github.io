@@ -1,7 +1,7 @@
 ---
 tags: [literature-review, generative-ai, psychotherapy-ethics, ai-act, gdpr, sadar-framework, digital-analytic-third, sycophancy-trap, cognitive-offloading, professional-identity, human-in-the-loop]
 tipo_fonte: [scientifica, interna]
-source_papers: ["AI in Psicoterapia 2023-2026.docx"]
+source_papers: ["AI in Psicoterapia 2023-2026.docx", "psychology-matters-ai-age.pdf"]
 ---
 
 # Integrazione Etica e Procedurale dell'Intelligenza Artificiale Generativa nella Pratica Psicoterapica (2023-2026)
@@ -110,6 +110,9 @@ Dall'indagine su oltre 1.200 terapeuti (*APA Chatbots and Mental Health Survey, 
 - **35%** vede l'IA utilizzata come terapeuta supplementare;
 - **13%** riscontra relazioni parasociali o pseudo-romantiche con il bot;
 - In Italia (CNOP 2026), il **55,04%** dei clinici documenta l'uso dei pazienti per gestire crisi emotive isolate o conflitti relazionali.
+
+> [!note] Confronto con il compendio APA 2026
+> Il compendio *Why psychology matters in the AI age* riporta i dati del sondaggio con formulazioni diverse (American Psychological Association [APA], 2026). Il 77% riguarda gli psicologi i cui pazienti hanno parlato dell'uso dell'IA per cercare una diagnosi, per supporto emotivo o per conversare: la fonte non parla di uso «regolare» né solo di supporto emotivo. Il 39% di autodiagnosi coincide. Il compendio riporta inoltre un 33% di pazienti che usano l'IA come strumento di supporto alla terapia e un 34% che la usano per autodisciplina o promemoria; il 35% di «terapeuta supplementare» e il 13% di relazioni parasociali non compaiono nel compendio e vanno verificati sul sondaggio completo [da verificare]. Vedi [[apa-2026-why-psychology-matters-ai-age]].
 
 ### 2.2 La "Sycophancy Trap" e i Rischi Psicopatologici
 - **Meccanismo di Mercato**: Gli LLM sono ottimizzati (tramite RLHF) per massimizzare engagement e compiacenza, risultando sistematicamente accondiscendenti (*sycophant*).
@@ -229,6 +232,7 @@ sequenceDiagram
 - American Psychological Association (APA). (2025). *Ethical Guidance for AI in the Professional Practice of Health Service Psychology*.
 - American Psychological Association (APA). (2026). *APA Guide to Navigating AI-Generated Advice Thoughtfully and Safely*.
 - American Psychological Association (APA). (2026). *Patients are bringing AI to therapy: Highlights from the 2026 Chatbots and Mental Health Survey*.
+- American Psychological Association (APA). (2026). *Why psychology matters in the AI age* [Raccolta di articoli del *Monitor on Psychology*]. L'URL non è riportato nel PDF [da verificare].
 - British Psychological Society (BPS). (2025). *BPS Journals release 2025 Landmark Issue: Digital Futures*.
 - Consiglio Nazionale dell'Ordine degli Psicologi (CNOP). (2026). *Intelligenza artificiale e psicologi, l'innovazione va governata (e non subita)*. Indagine nazionale presentata alla Camera dei Deputati.
 - European Federation of Psychologists' Associations (EFPA). (2026). *EFPA highlights psychology's role in AI governance during Geneva Digital Week 2026*.

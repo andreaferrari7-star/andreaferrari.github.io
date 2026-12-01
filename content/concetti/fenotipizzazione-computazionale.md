@@ -63,6 +63,14 @@ Alcuni segnali si riscontrano trasversalmente in piu disturbi (Mocnik et al., 20
 - **Opacita algoritmica:** Le architetture puramente deep learning rischiano di essere "black-box"; l'ancoraggio a feature osservabili favorisce la trasparenza (XAI) (Mocnik et al., 2025).
 - **Bias di campionamento:** I dataset di addestramento riflettono prevalentemente popolazioni WEIRD (Western, Educated, Industrialized, Rich, Democratic), limitando la generalizzabilita transculturale [da verificare].
 
+### LLM come sintesi dei dati passivi e uso condiviso con il paziente
+Gli studi seguenti sono riportati da un articolo divulgativo del *Monitor on Psychology* (Stringer, 2026) e non sono stati verificati sugli originali.
+- In uno studio, ChatGPT ha sintetizzato sonno, passi, chiamate e messaggi, distanza percorsa e tempo trascorso a casa per evidenziare informazioni clinicamente rilevanti (studio pubblicato su *Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies*, 2024, citato in Stringer, 2026). I ricercatori si aspettavano che i clinici volessero usare lo strumento per una diagnosi di lavoro prima del primo colloquio. I clinici hanno invece preferito usarlo insieme al paziente per scoprire i pattern di comportamento e collegarli ai motivi della richiesta d'aiuto (Stringer, 2026).
+- **Esempio clinico CBT:** se i dati mostrano che ansia e insonnia aumentano nei giorni in cui il paziente non esce di casa, il terapeuta può lavorare sui costi dell'evitamento e proporre piccoli esperimenti comportamentali (iniziare la giornata in un bar o con una passeggiata), poi verificarne gli effetti nelle sedute successive anche sulle metriche (Stringer, 2026).
+- **Discriminazione:** i dati dei sensori sono stati usati per rilevare quando uno studente ha subito un trattamento ingiusto: dopo l'episodio passa più tempo fuori dal campus, è più attivo la sera e usa di più il telefono nel pomeriggio. Lo studio non era ancora pubblicato (Stringer, 2026) [da verificare].
+- **Progettazione:** nei progetti di predizione da dispositivi indossabili, gli psicologi aiutano a scegliere i costrutti da misurare e brevi questionari EMA che non sovraccarichino i partecipanti, e a selezionare le variabili sulla base della teoria invece che solo dei dati (Palmer, 2026).
+- **Neuroimaging:** l'articolo descrive almeno sei «biotipi» di depressione legati a circuiti cerebrali in fMRI e prospetta l'integrazione con i dati dei sensori tramite modelli multimodali; un trattamento mirato al biotipo cognitivo avrebbe dato remissione nell'86% dei casi in uno studio non ancora pubblicato (Stringer, 2026) [da verificare].
+
 ---
 
 ## Applicazioni Cliniche
@@ -83,9 +91,11 @@ Alcuni segnali si riscontrano trasversalmente in piu disturbi (Mocnik et al., 20
 - Low, D. M., Bentley, K. H., & Ghosh, S. S. (2020). Automated assessment of psychiatric disorders using speech: a systematic review. *Laryngoscope Investigative Otolaryngology*, 5(1), 96-116. https://doi.org/10.1002/lio2.354
 - Rohani, D. A., Faurholt-Jepsen, M., Kessing, L. V., & Bardram, J. E. (2018). Correlations between objective behavioral features collected from mobile and wearable devices and depressive mood symptoms in patients with affective disorders: systematic review. *JMIR Mhealth Uhealth*, 6(8):e165. https://doi.org/10.2196/mhealth.9691
 - Saccaro, L. F., Amatori, G., Cappelli, A., Mazziotti, R., Dell'Osso, L., & Rutigliano, G. (2021). Portable technologies for digital phenotyping of bipolar disorder: a systematic review. *Journal of Affective Disorders*, 295, 323-338. https://doi.org/10.1016/j.jad.2021.08.052
+- Palmer, C. (2026, giugno). Bringing psychological expertise into AI development. *Monitor on Psychology*. Raccolto in American Psychological Association (2026), *Why psychology matters in the AI age*. Volume e URL non riportati [da verificare].
+- Stringer, H. (2026, gennaio/febbraio). AI, neuroscience, and data are fueling personalized mental health care. *Monitor on Psychology*. Raccolto in American Psychological Association (2026), *Why psychology matters in the AI age*. Volume e URL non riportati [da verificare].
 
 ---
 
 ## Relazioni
 
-- Vedi anche: [[multimodal-observable-cues-in-psychiatry]], [[social-media-phenotyping-anxiety]], [[wearable-sensor-fusion-adherence]], [[modello-centauro-clinico]], [[explainable-mental-health-diagnosis]], [[algorithmic-tractability-in-psychotherapy]]
+- Vedi anche: [[multimodal-observable-cues-in-psychiatry]], [[social-media-phenotyping-anxiety]], [[wearable-sensor-fusion-adherence]], [[modello-centauro-clinico]], [[explainable-mental-health-diagnosis]], [[algorithmic-tractability-in-psychotherapy]], [[apa-2026-why-psychology-matters-ai-age]]

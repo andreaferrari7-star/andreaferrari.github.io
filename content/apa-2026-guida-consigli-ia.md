@@ -55,4 +55,4 @@ source_papers: ["guide-navigating-ai-advice.pdf"]
 - American Psychological Association. (2026, giugno). *APA guide to navigating AI-generated advice thoughtfully and safely*. L'URL non è riportato nel PDF [da verificare].
 
 ## Relazioni
-- Vedi anche: [[health-advisory-ai-chatbots-wellness-apps-mental-health]], [[sycophantic-mirroring]], [[uso-problematico-chatbot-ai]], [[artificial-intimacy]], [[rischio-suicidario-ai-limits]], [[mental-privacy-in-clinical-ai]], [[single-person-echo-chambers]], [[ethical-guidance-professional-practice-1]]
+- Vedi anche: [[health-advisory-ai-chatbots-wellness-apps-mental-health]], [[sycophantic-mirroring]], [[uso-problematico-chatbot-ai]], [[artificial-intimacy]], [[rischio-suicidario-ai-limits]], [[mental-privacy-in-clinical-ai]], [[single-person-echo-chambers]], [[ethical-guidance-professional-practice-1]], [[apa-2026-why-psychology-matters-ai-age]] (compendio APA che adatta la guida in sei temi da affrontare con i pazienti), [[gestione-clinica-paziente-ia]]

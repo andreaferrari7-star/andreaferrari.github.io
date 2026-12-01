@@ -1,14 +1,14 @@
 ---
 tags: [supervisione, large-language-models, psychotherapy, anxiety]
-tipo_fonte: [evento, scientifica]
-source_papers: ["06-10 Lezione_ RAG, LLM in Psicoterapia e Governance Etica.txt", "1-s2.0-S0005796725002736-main.pdf", "informatics-12-00029.pdf"]
+tipo_fonte: [evento, scientifica, interna]
+source_papers: ["06-10 Lezione_ RAG, LLM in Psicoterapia e Governance Etica.txt", "1-s2.0-S0005796725002736-main.pdf", "informatics-12-00029.pdf", "10-23 Riunione_ Progettazione corso AI per clinici, struttura moduli, target, etica e accreditamento-transcript.txt"]
 ---
 
 # Supervisione Clinica e Intelligenza Artificiale
 
 **Summary**: Inquadramento teorico ed evidenze empiriche sull'utilizzo dei Large Language Models e chatbot come strumenti a supporto della supervisione e dell'intervisione in psicoterapia. L'analisi include lo studio pionieristico di Cosentino et al. (2026) su allievi specializzandi e terapeuti esperti, focalizzandosi su timore della colpa, ansia sociale, rischi di de-skilling e sycophancy, la rassegna di Shafran et al. (2026) sugli strumenti di IA per la supervisione in CBT e lo studio di Cioffi et al. (2025) sul feedback di supervisione generato da ChatGPT-4.
 **Fonti**: [[06-10-lezione-rag-llm|Lezione e Seminario: RAG, LLM in Psicoterapia, Supervisione e Governance Etica (10 Giugno 2026)]]; [[shafran-et-al-2026|Shafran et al. (2026)]]; [[cioffi-et-al-2025|Cioffi et al. (2025)]]
-**Last updated**: 2026-10-17
+**Last updated**: 2026-11-06
 
 ---
 
@@ -99,6 +99,12 @@ graph TD
 - **Feedback di supervisione generato da ChatGPT-4 (Cioffi et al., 2025).** Specializzandi in psicoterapia della Gestalt hanno valutato alla cieca tre feedback sullo stesso caso clinico: ChatGPT-4 senza contesto, ChatGPT-4 orientato da un prompt sulla supervisione gestaltica, un supervisore esperto. Il feedback orientato dal prompt è stato giudicato migliore di quello senza contesto nella dimensione relazionale ed emotiva, dove non differisce dal supervisore umano, e migliore anche del supervisore nell'orientamento professionale. Il supervisore umano è stato giudicato migliore nell'evidenziare le aree di miglioramento; su chiarezza, completezza e analisi delle tecniche non ci sono differenze. Lo studio usa un solo caso e un solo supervisore e misura la soddisfazione degli specializzandi, non gli effetti sulle competenze: vedi [[cioffi-et-al-2025]].
 - Gli autori propongono una supervisione *blended* a due livelli, con un primo feedback dell'IA rivisto poi dal supervisore esperto, e l'uso dell'IA tra un incontro di supervisione e l'altro (Cioffi et al., 2025).
 - La rassegna converge con quanto emerso nella lezione del 10 giugno (cfr. [[06-10-lezione-rag-llm]]): l'IA è un complemento, non un sostituto, della supervisione umana, e il rischio di de-skilling è centrale. Shafran et al. (2026) aggiungono che le prove sperimentali sui modelli di formazione e supervisione, con o senza IA, sono ancora scarse.
+
+---
+
+## Osservazioni del Gruppo (non empiriche)
+
+- In riunione è emersa l'impressione che alcuni allievi usino l'IA anche come una supervisione informale, con domande del tipo «ho questo paziente, cosa ci faccio?», e che possano essere restii a parlarne con i didatti, forse per il dubbio di fare qualcosa di sbagliato (cfr. riunione del gruppo del 23 ottobre 2026). È un'impressione non misurata, da non confondere con un dato di prevalenza. Merita un confronto con il legame tra ansia sociale e attrattiva dell'IA riportato sopra.
 
 ---
 

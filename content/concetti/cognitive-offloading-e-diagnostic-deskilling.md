@@ -1,7 +1,7 @@
 ---
 tags: [psychotherapy, automation-bias, large-language-models]
 tipo_fonte: [scientifica, interna]
-source_papers: ["AI in Psicoterapia 2023-2026.docx", "fpsyg-16-1550621.pdf"]
+source_papers: ["AI in Psicoterapia 2023-2026.docx", "fpsyg-16-1550621.pdf", "psychology-matters-ai-age.pdf"]
 ---
 
 # Cognitive Offloading e Diagnostic Deskilling in Psicoterapia
@@ -84,6 +84,15 @@ L'**Automation Bias** è la tendenza euristica a sovrastimare l'affidabilità, l
 - Il *cognitive offloading* è l'uso di supporti esterni per svolgere compiti cognitivi (Risko & Gilbert, 2016, citati in Jose et al., 2025). In ambito educativo, Jose et al. (2025) osservano che l'IA facilita il compito ma riduce le occasioni di richiamo attivo e di problem solving.
 - Le contromisure didattiche che propongono sono vicine all'«attrito cognitivo intenzionale» descritto sopra: rielaborare con parole proprie le risposte dell'IA, sessioni periodiche di lavoro senza IA, discussione tra pari (Jose et al., 2025). L'articolo riguarda gli studenti, non i clinici: l'estensione alla formazione in psicoterapia è un'analogia, non un dato. Vedi [[jose-et-al-2025]].
 
+### Evidenze empiriche sull'offloading verso l'IA
+Gli studi seguenti sono riportati da un articolo divulgativo del *Monitor on Psychology* (Abrams, 2026b) e non sono stati verificati sugli originali.
+- **Perché si delega:** si delega un compito quando lo strumento lo svolge meglio o quando fa risparmiare fatica, perché le persone tendono a scegliere la via cognitivamente meno costosa (*cognitive misers*; Fiske & Taylor, 1984, citati in Abrams, 2026b). Delegare la memoria migliora la prestazione finché l'informazione salvata è disponibile; se manca, si ricorda meno che affidandosi solo alla memoria (Grinschgl et al., 2021, citati in Abrams, 2026b). L'uso del GPS è stato associato a un peggiore senso dell'orientamento (Miola et al., 2024; Dahmani & Bohbot, 2020, citati in Abrams, 2026b).
+- **Pensiero critico:** in uno studio su 319 lavoratori della conoscenza, chi aveva più fiducia nell'IA generativa dichiarava di esercitare meno pensiero critico quando la usava (Lee et al., 2025, citati in Abrams, 2026b). Chi si documentava con strumenti di IA invece che con una normale ricerca web scriveva consigli più brevi e meno dettagliati, giudicati dai lettori meno utili e meno affidabili (Melumad et al., 2025, citati in Abrams, 2026b). Lo studio EEG del MIT su [[cognitive-debt-in-generative-ai|debito cognitivo]] è indicato dall'articolo come non ancora sottoposto a revisione (Kosmyna et al., 2025, citati in Abrams, 2026b).
+- **Uso strutturato:** su 150 partecipanti, i saggi scritti con ChatGPT guidato da prompt strutturati (riflessione autonoma, ricerca mirata, revisione critica dell'argomento) hanno ottenuto i punteggi più alti dagli esperti, rispetto a senza IA e a ChatGPT senza guida (Gerlich, 2025, citato in Abrams, 2026b). Gerlich propone di rovesciare il prompting abituale: ragionare prima da soli, porre domande puntuali senza rivelare il progetto, poi dare all'IA domanda e soluzione chiedendo un riscontro, per ridurre l'ancoraggio. La logica è la stessa dell'«attrito cognitivo intenzionale» descritto sopra.
+- **Metacognizione:** in un esperimento su 250 dipendenti di una società di consulenza, l'accesso a ChatGPT ha prodotto lavori giudicati più creativi soprattutto in chi aveva alte capacità metacognitive, che usava l'IA in modo deliberato e non passivo (Lu et al., 2025, citati in Abrams, 2026b).
+- **Deskilling in medicina:** in un esperimento naturale in Polonia, il tasso di rilevazione dei polipi nelle colonscopie eseguite senza IA è sceso dal 28,4% al 22,4% nei 3 mesi successivi all'introduzione dell'IA nel flusso di lavoro (Budzyń et al., 2025, citati in Abrams, 2026b). È probabilmente lo studio sui gastroenterologi citato alla Giornata Nazionale della Psicologia 2026 (vedi [[automation-bias-clinical-reasoning]]). Un progetto finanziato dalla NSF studia in radiologia e chirurgia laparoscopica se l'IA accelera il decadimento di abilità già apprese, se chi si forma con l'IA impara meno a fondo e se l'IA rende i clinici troppo sicuri di sé (Abrams, 2026b).
+- **Esperti e novizi:** gli esperti valutano meglio gli output dell'IA, i novizi faticano a riconoscerne gli errori; le organizzazioni però non sanno sempre distinguere gli uni dagli altri. Una proposta è l'analisi dei compiti, che separa i compiti da completare da quelli che servono ad apprendere (Abrams, 2026b). Per la formazione clinica questo suggerisce di tenere la concettualizzazione del caso tra i compiti di apprendimento non delegabili, che è un'inferenza, non un dato.
+
 ---
 
 ## Relazioni
@@ -96,8 +105,11 @@ L'**Automation Bias** è la tendenza euristica a sovrastimare l'affidabilità, l
 - [[ai-in-psicoterapia-2023-2026]]
 - [[jose-et-al-2025]]
 - [[cognitive-debt-in-generative-ai]]
+- [[apa-2026-why-psychology-matters-ai-age]]
+- [[automation-bias-clinical-reasoning]]
 
 ## Riferimenti Bibliografici
+- Abrams, Z. (2026b, luglio/agosto). How AI is reshaping human skills and thinking. *Monitor on Psychology*. Raccolto in American Psychological Association (2026), *Why psychology matters in the AI age*. Volume e URL non riportati [da verificare].
 - Jose, B., Cherian, J., Verghis, A. M., Varghise, S. M., S, M., & Joseph, S. (2025). The cognitive paradox of AI in education: Between enhancement and erosion. *Frontiers in Psychology*, *16*, 1550621. https://doi.org/10.3389/fpsyg.2025.1550621
 - Parasuraman, R., & Manzey, D. H. (2010). Complacency and bias in human use of automation: An attentional integration. *Human Factors*, *52*(3), 381–410. https://doi.org/10.1177/0018720810376055
 - Signorini, S., & Paganin, W. (2026). Artificial intelligence as a digital analytic third: The SADAR framework for reflective supervision in psychotherapy. *Frontiers in Psychology*, *17*, 1690291. https://doi.org/10.3389/fpsyg.2026.1690291

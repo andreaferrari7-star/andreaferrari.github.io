@@ -1,7 +1,7 @@
 ---
 tags: [cognitive-debt, cognitive-offloading, neurocognition, eeg-connectivity, dual-system-theory, cognitive-miserliness, crt, alpha-beta-suppression, executive-functions, generative-ai]
 tipo_fonte: scientifica
-source_papers: ["main (1).pdf", "fpsyg-16-1550621.pdf"]
+source_papers: ["main (1).pdf", "fpsyg-16-1550621.pdf", "psychology-matters-ai-age.pdf"]
 ---
 
 # Accumulo di Debito Cognitivo nell'Uso dell'IA Generativa (Cognitive Debt in Generative AI)
@@ -48,6 +48,7 @@ Nello studio controllato condotto dal Media Lab del MIT (Kosmyna et al., 2025; r
 * **Condizione Brain-Only:** I partecipanti che non hanno utilizzato alcun supporto tecnologico hanno mostrato la più robusta, densa e diffusa integrazione di rete funzionale inter-emisferica, con una forte coordinazione tra le cortecce prefrontali e i nodi parieto-occipitali.
 * **Condizione Search Engine:** I partecipanti che hanno utilizzato i motori di ricerca tradizionali hanno mostrato pattern intermedi, contraddistinti da una consistente attivazione visuo-spaziale e di scanning critico.
 * **Condizione LLM (ChatGPT):** I partecipanti supportati dall'IA generativa hanno manifestato una drastica **riduzione della connettività globale di rete**, operando in uno stato di minimo ingaggio attentivo ed esecutivo.
+* **Stato della pubblicazione:** lo studio è un preprint su arXiv. Un articolo del *Monitor on Psychology* lo indica come non ancora sottoposto a revisione tra pari (Abrams, 2026b). Lo stesso articolo riporta che un uso strutturato di ChatGPT può migliorare la qualità dei saggi (Gerlich, 2025, citato in Abrams, 2026b): l'effetto dipende quindi anche da come viene usato lo strumento. Vedi [[cognitive-offloading-e-diagnostic-deskilling]].
 
 ### 2. Le Bande $\alpha$ e $\beta$ come Indici del Debito
 * **Banda $\alpha$ (8–12 Hz):** Fondamentale per l'inibizione selettiva dei distrettori ambientali, la focalizzazione interna e la regolazione della memoria di lavoro. Il gruppo *LLM-to-brain* (coloro che dopo tre sessioni con ChatGPT sono passati alla scrittura autonoma) ha mostrato una netta **depressione della sincronizzazione $\alpha$**, indicando vulnerabilità alla distrazione e incapacità di strutturare il flusso ideativo endogeno.
@@ -64,6 +65,7 @@ La mente umana è un "avaro cognitivo" (*cognitive miser*; Stanovich, 2009; Deng
 - Contromisure didattiche proposte: rielaborare con parole proprie le risposte dell'IA, sessioni periodiche senza IA, discussione tra pari (Jose et al., 2025). Vedi [[jose-et-al-2025]].
 
 ## Riferimenti Bibliografici
+- Abrams, Z. (2026b, luglio/agosto). How AI is reshaping human skills and thinking. *Monitor on Psychology*. Raccolto in American Psychological Association (2026), *Why psychology matters in the AI age*. Volume e URL non riportati [da verificare].
 - Kosmyna, N., Hauptmann, E., Yuan, Y. T., Situ, J., Liao, X.-H., Beresnitzky, A. V., et al. (2025). *Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant for essay writing task* (arXiv:2506.08872). arXiv.
 - Liao, H.-Y., Ko, C.-H., & Yen, C.-F. (2026). Problematic ChatGPT use: Manifestations, etiologies, and evaluation. *Biomedical Journal*, *49*(1), 100998. https://doi.org/10.1016/j.bj.2026.100998
 - Stanovich, K. E. (2009). *Decision making and rationality in the modern world*.
@@ -81,3 +83,5 @@ La mente umana è un "avaro cognitivo" (*cognitive miser*; Stanovich, 2009; Deng
 - [[large-language-models]]
 - [[over-deference-in-llm-supervision]]
 - [[quattro-condizioni-liceita-ia-psicologia]]
+- [[cognitive-offloading-e-diagnostic-deskilling]]
+- [[apa-2026-why-psychology-matters-ai-age]]
